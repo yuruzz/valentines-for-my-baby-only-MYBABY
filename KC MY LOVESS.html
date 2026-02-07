@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine? 💕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container" id="mainContainer">
+        <div class="bg-gif-container">
+            <div class="tenor-gif-embed" data-postid="6089043773656829204" data-share-method="host" data-aspect-ratio="1.23333" data-width="100%"><a href="https://tenor.com/view/jumping-bear-hearts-no-png-gif-6089043773656829204">Jumping Bear Hearts No Png Sticker</a>from <a href="https://tenor.com/search/jumping+bear+hearts+no+png-stickers">Jumping Bear Hearts No Png Stickers</a></div>
+        </div>
+        <h1>HAIII BABIII</h1>
+        <p class="question">Will You Be My Valentine? PWEASEEE🥺🙏</p>
+        
+        <div class="buttons">
+            <button id="yesBtn">Yes! 💕</button>
+            <button id="noBtn">No 😢</button>
+        </div>
+        
+        <div class="response" id="response"></div>
+        
+        <div class="gif-container" id="gifContainer" style="display: none;">
+            <div class="gif-message">AWWWW THANK YOU SO MUCH!!!!! MWAMWAWMAWAMWA</div>
+            <div class="tenor-gif-embed" data-postid="22536058" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/bear-kiss-bear-kisses-kiss-kisses-love-gif-22536058">Bear Kiss Bear Kisses Sticker</a>from <a href="https://tenor.com/search/bear+kiss-stickers">Bear Kiss Stickers</a></div>
+            <button class="next-btn" id="yesNextBtn">Next ➡️</button>
+        </div>
+        
+        <div class="date-time-selection" id="dateTimeSelection" style="display: none;">
+            <p class="date-time-title">What time and date are you free? 📅🕐</p>
+            <div class="date-time-inputs">
+                <input type="date" id="dateInput" class="input-field">
+                <input type="time" id="timeInput" class="input-field">
+            </div>
+            <button class="next-btn" id="dateTimeNextBtn">Next ➡️</button>
+        </div>
+        
+        <div class="gift-selection" id="giftSelection">
+            <p class="gift-title">Pick a Gift! 🎁</p>
+            <div class="gift-image-container" id="giftImageContainer">
+                <div class="gift-wrapper gift-left" data-gift="kisses">
+                    <img src="images/gift.png" alt="Surprise Gift" class="gift-image">
+                    <p class="gift-label" style="display: none;">Love Letter 💋</p>
+                </div>
+                <div class="gift-wrapper gift-middle" data-gift="lego">
+                    <img src="images/gift.png" alt="Surprise Gift" class="gift-image">
+                    <p class="gift-label" style="display: none;">Lego 🧱</p>
+                </div>
+                <div class="gift-wrapper gift-right" data-gift="makeout">
+                    <img src="images/gift.png" alt="Surprise Gift" class="gift-image">
+                    <p class="gift-label" style="display: none;">Make Out Sesh 😘</p>
+                </div>
+            </div>
+            <div class="gift-options" style="display: none;">
+                <button class="gift-btn" data-gift="kisses">Kisses 💋</button>
+                <button class="gift-btn" data-gift="lego">Lego 🧱</button>
+                <button class="gift-btn" data-gift="makeout">A Make Out Sesh 😘</button>
+            </div>
+            <p class="gift-confirmation" id="giftConfirmation" style="display: none;">Are you sure about this? 🤔</p>
+            <div class="gift-confirmation-buttons" id="giftConfirmationButtons" style="display: none;">
+                <button class="confirm-yes" id="giftConfirmYes">Yes! ✨</button>
+                <button class="confirm-no" id="giftConfirmNo">No, go back</button>
+            </div>
+        </div>
+        
+        <div class="letter-section" id="letterSection">
+            <div class="letter-container">
+                <div class="letter-full-envelope">
+                    <div class="letter-full-flap"></div>
+                    <div class="letter-full-back"></div>
+                    <div class="letter-full-front"></div>
+                    <div class="letter-full-paper">
+                        <div class="letter-full-content">
+                            <p class="letter-greeting">💕 My Dearest 💕</p>
+                            <p class="letter-message">You are my</p>
+                            <p class="letter-message-highlight">❤️ EVERYTHING! ❤️</p>
+                            <div class="letter-full-hearts">💖💖💖</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="letter-buttons-container">
+                <button class="letter-back-btn" id="letterBackBtn">⬅️ Go Back</button>
+                <button class="letter-next-btn" id="letterNextBtn">Next 💕</button>
+            </div>
+        </div>
+        
+        <div class="confirmation-modal" id="giftConfirmationModal">
+            <div class="confirmation-content">
+                <p>Are you sure about this? 💕</p>
+                <div class="confirmation-buttons">
+                    <button class="confirm-yes" id="confirmYes">Yes! ✨</button>
+                    <button class="confirm-no" id="confirmNo">No, go back</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="food-selection" id="foodSelection">
+            <p class="food-title">Where do you want to eat? 🍽️</p>
+            <div class="food-image-container" id="foodImageContainer">
+                <img src="images/food-ramen.png" alt="Ramen" class="food-image" id="foodRamen">
+                <img src="images/food-jollibee.png" alt="Jollibee" class="food-image" id="foodJollibee">
+                <img src="images/food-mcdo.png" alt="McDo" class="food-image" id="foodMcdo">
+                <img src="images/food-yellowcab.png" alt="Yellow Cab" class="food-image" id="foodYellowcab">
+                <img src="images/food-anywhere.png" alt="Wherever you like" class="food-image" id="foodAnywhere">
+                <div class="image-placeholder" id="foodPlaceholder">Select a food option below 👇</div>
+            </div>
+            <div class="food-options">
+                <button class="food-btn" data-food="ramen">Ramen 🍜</button>
+                <button class="food-btn" data-food="jollibee">Jollibee 🍗</button>
+                <button class="food-btn" data-food="mcdo">McDo 🍔</button>
+                <button class="food-btn" data-food="yellowcab">Yellow Cab 🍕</button>
+                <button class="food-btn" data-food="anywhere">Anywhere u like ✨</button>
+            </div>
+            <p class="libre-text">Libre ko <span class="cool-shades">😎</span></p>
+            <button class="finish-btn" id="finishBtn" style="display: none;">Finish 🎉</button>
+        </div>
+        
+        <div class="gallery-section" id="gallerySection" style="display: none;">
+            <p class="gallery-title">Check out our memories! 📸✨</p>
+            <div class="gallery-container">
+                <div class="tenor-gif-embed" data-postid="25374095" data-share-method="host" data-aspect-ratio="1.23552" data-width="100%"><a href="https://tenor.com/view/andrearollon-gif-25374095">Andrearollon GIF</a>from <a href="https://tenor.com/search/andrearollon-gifs">Andrearollon GIFs</a></div>
+                <a href="collage.html"><img src="images/memory1.jpg" alt="Memory 1" class="gallery-image"></a>
+                <a href="collage.html"><img src="images/memory2.jpg" alt="Memory 2" class="gallery-image"></a>
+                <a href="collage.html"><img src="images/memory3.jpg" alt="Memory 3" class="gallery-image"></a>
+            </div>
+            <button class="next-btn" id="galleryNextBtn">Continue ➡️</button>
+        </div>
+        
+        <div class="rating-section" id="ratingSection" style="display: none;">
+            <p class="rating-title">How did you like my code? 🥺</p>
+            <div class="stars-container">
+                <span class="star" data-rating="1">⭐</span>
+                <span class="star" data-rating="2">⭐</span>
+                <span class="star" data-rating="3">⭐</span>
+                <span class="star" data-rating="4">⭐</span>
+                <span class="star" data-rating="5">⭐</span>
+            </div>
+            <p class="rating-text" id="ratingText"></p>
+            <button class="finish-btn" id="submitRatingBtn">Submit Rating 💕</button>
+            <div class="rating-result" id="ratingResult" style="display: none;">
+                <p class="result-message" id="resultMessage"></p>
+                <p class="result-stars" id="resultStars"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+</body>
+</html>
